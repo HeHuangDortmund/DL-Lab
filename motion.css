@@ -1,0 +1,22 @@
+.scene{margin:18px 0;background:#fff;border:1px solid #dae5ec;padding:22px;border-radius:20px;box-shadow:0 10px 35px #173b5609}
+.picks label{font-size:12px;margin:0;color:#587082}.picks select{display:block;padding:7px 11px;margin-top:4px;color:#153447}
+.deck{margin:17px 0;display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:linear-gradient(110deg,#263d99,#5079ee);padding:14px;border-radius:12px;color:white}
+.deck button,.deck select{background:#ffffff10;color:#ffffff;border-color:#ffffff30;padding:7px 11px}.deck select option{color:#123}
+.deck #play{background:#ffffff;color:#224ccc;min-width:85px}.deck input{flex:1;min-width:90px;padding:0;accent-color:#bbdfff;cursor:pointer}
+#clock{font:13px Consolas,monospace;min-width:100px;text-align:center}
+.readouts,.panels,.attgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:15px}
+.readouts div{border-left:3px solid #83abff;padding-left:13px;color:#576f86;font-size:13px}
+.readouts b{font:600 24px/1.4 Consolas,monospace;color:#203973;display:block}
+.panels{grid-template-columns:repeat(3,minmax(0,1fr))}.attgrid{grid-template-columns:1fr 1fr}
+.viz{background:#f6f9fb;border:1px solid #e7eef3;border-radius:13px;padding:15px;min-width:0}
+.viz h3{margin:0 0 10px}.viz canvas{width:100%;border-radius:8px}.viz #weights .chart,.viz #curve .chart{aspect-ratio:1.25}
+.explain{background:#f0f4ff;color:#304fa8;padding:12px 16px;border-radius:10px;margin-top:16px}
+.vector,.delta{background:#e9f2ff;padding:12px;border-radius:9px;font:15px/1.6 Consolas,monospace;margin:12px 0;overflow-wrap:anywhere}
+.delta{display:flex;justify-content:space-between;align-items:center;padding:4px 10px;margin:5px 0}.delta i{background:#4274ff;height:7px;border-radius:5px}
+.matrix button{padding:9px 0;border:0;font-size:13px;border-radius:6px;min-width:0}
+.thread{stroke-dasharray:8 4;animation:trace 1.2s linear infinite}
+@keyframes trace{to{stroke-dashoffset:-36}}
+@media(prefers-reduced-motion:reduce){.thread{animation:none}}
+@media(max-width:1120px){.panels{grid-template-columns:repeat(2,1fr)}.panels .viz:last-child{grid-column:1/-1}.viz #curve .chart{max-width:300px;margin:auto}}
+@media(max-width:760px){.panels,.attgrid{grid-template-columns:minmax(0,1fr)}.scene{padding:12px}.deck{gap:6px;padding:10px}.deck button{padding:6px 8px}.readouts{grid-template-columns:1fr 1fr}.matrix button{font-size:11px}.viz{padding:11px}.picks{gap:6px}.picks select{padding:6px}}
+body:not(.playing) .thread{animation-play-state:paused} .scene:fullscreen{overflow:auto;border-radius:0;margin:0;padding:3vh 4vw}.scene:fullscreen .viz{font-size:16px}.scene:fullscreen .matrix button{font-size:16px}

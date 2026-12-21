@@ -1,0 +1,42 @@
+/* Light classroom theme */
+body{background:linear-gradient(120deg,#f5f9ff,#f4f6ff) fixed;color:#172c53;--line:#dfe6f6;--dim:#556888;--green:#315fec}
+#rail{background:white;color:#425675;border-right:1px solid var(--line)}
+.brand{color:#193266}.brand small,#rail .section,.bottom{color:#627697}
+.mark{background:linear-gradient(140deg,#187fff,#654af1);color:white;box-shadow:0 5px 11px #3660ff29}
+#rail .active,#rail .active:hover{background:#eaf1ff;color:#2659dd;box-shadow:inset 3px 0 #376eff}
+#rail button:hover{background:#f5f7ff;color:#1f4cce}
+header{height:64px;font-size:14px}.hero{background:linear-gradient(114deg,#1f51d0,#3773f5 57%,#8265e8);box-shadow:0 10px 24px #4062bc16}
+.hero .light:hover{background:#eef2ff}.hero button:not(.light),.hero .packet{background:#ffffff17;border-color:#dbe6ffa6;color:white}
+.hero button:not(.light):hover,.hero .packet:hover{background:#ffffff32}.card,.metric,.scene{box-shadow:0 5px 20px #1d45aa08}
+button.fill,.btn.fill{background:linear-gradient(120deg,#2368f6,#475ce8);box-shadow:0 2px 6px #315fec18}
+button.fill:hover,.btn.fill:hover{filter:brightness(.93)}
+input,textarea,select,button,.btn{border-color:#d7dff1;accent-color:#3566e5}
+:focus-visible{outline:3px solid #8cb7ff;outline-offset:2px}textarea:focus,input:focus{outline:none;border-color:#668dff;box-shadow:0 0 0 3px #4378ff17}
+input[type=checkbox]{accent-color:#306afa}.deck{background:linear-gradient(115deg,#2751c1,#4679ed 60%,#7860df)}
+.scene .viz,.viz,.vector{background:#f6f8ff}.notice{color:#2a487e}.selected{border-color:#739cff}.tag:not(.muted,.warn,.purple){background:#edf2ff;color:#2257cf}
+.mapLayout{grid-template-columns:clamp(222px,21%,300px) minmax(0,1fr);gap:16px}
+.mapLayout>.card:first-child{padding:14px 11px}.mapLayout>.card>.wrap:first-child{gap:7px}
+#branches{height:clamp(475px,62vh,750px);scrollbar-width:thin;margin-top:10px}
+#lookup{min-width:100%;padding:8px 10px;font-size:13px}.branch{background:transparent;font-weight:500;padding:7px 6px;margin:2px 0}
+.branch:hover,.leaf:hover{background:#f2f6ff}.limb{margin-left:11px;padding-left:9px;border-color:#dbe4f7}
+.limb .branch{padding:6px;font-size:13px}.leaf{display:flex;width:100%;margin:1px 0;padding:5px 8px;border-color:transparent;color:#4e6288;font-weight:400}
+.leaf.selected{color:#234fc9;background:#e7efff;border-color:#bbd0ff;font-weight:650}
+#insight{padding:19px;min-width:0;scroll-margin-top:14px}
+#insight small{font-size:13px;color:#4160ab}#insight h2{font-size:21px;margin-top:3px}
+#insight h2 span{display:inline-block;color:#4d6180;font-weight:400;margin-left:14px;font-size:14px}
+#insight:fullscreen{background:#fff;padding:3.5vh 6vw;overflow:auto;border-radius:0}
+#insight:fullscreen .atlas{max-height:54vh}
+.mapScroll{overflow-x:auto;margin:14px 0;border-radius:13px;border:1px solid #dfe9ff;background-color:#fafcff;background-image:radial-gradient(#dae5fd .9px,transparent 1px);background-size:15px 15px}
+.atlas{display:block;width:100%;min-width:565px;max-height:420px;padding:7px 2px}
+.mapNode{cursor:pointer;outline:none}.mapNode:hover rect,.mapNode:focus-visible rect{stroke:currentColor;stroke-width:2.6;fill:white}
+.process{padding:10px 2px 0;color:#334c80}
+.stages{display:flex;align-items:center;gap:5px;margin:9px 0 12px}.stages span{font-size:clamp(12px,1.02vw,15px);text-align:center;flex:1;background:#eff4ff;color:#1e479f;border-radius:9px;padding:9px 4px;font-weight:600}
+.stages i{font:600 12px/20px Arial;background:#fff;border-radius:50%;width:20px;display:inline-block;margin-right:5px;color:#3369f5}
+.stages em{font-size:19px;font-style:normal;color:#829ee8}.stages span:last-child{background:#f1eaff;color:#6532b4}
+.promptText{background:#fff7e9;border-radius:9px;padding:10px 14px;font-size:14px;color:#835018}
+.atlasActions{margin-top:14px}.atlasActions span{margin-left:auto;font-size:12px}.atlasActions button{padding:8px 13px}
+#apiNote{color:#b33b4f}
+@media(max-width:1120px){.mapLayout{grid-template-columns:209px minmax(0,1fr);gap:11px}#insight{padding:13px}.stages i{display:none}}
+@media(max-width:930px){header{height:auto}.brand .mark{min-width:40px;line-height:40px}}
+@media(max-width:860px){.mapLayout{grid-template-columns:minmax(0,1fr)}#branches{height:215px}.mapLayout #lookup{min-width:140px}.stages{flex-wrap:wrap}.stages span{min-width:48px}.atlasActions span{margin:0}.mapScroll{scrollbar-width:thin}}
+@media(max-width:550px){#insight h2 span{display:block;margin:0}.stages{display:grid;grid-template-columns:1fr}.stages em{line-height:12px;text-align:center;transform:rotate(90deg)}.stages i{display:inline-block}}
